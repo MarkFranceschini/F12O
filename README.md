@@ -10,6 +10,9 @@ binary in `bin/`, runs [pi](https://github.com/badlogic/pi-mono) as the
 coding agent from its own `node_modules`, and starts and stops the factory
 daemon itself.
 
+<img width="1450" height="838" alt="image" src="https://github.com/user-attachments/assets/f12dc6e7-6ee7-40b7-a3f2-6848c9952c7a" />
+
+
 ## How it works
 
 A **factory** is a loop: it hands the state of the work to one machine,
