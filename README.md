@@ -47,6 +47,9 @@ Every machine is a folder with its instructions (`AGENTS.md`), its model
 The factory commits the work into the target folder as it goes, one commit
 per task, so a run can be stopped and carried on later.
 
+<img width="681" height="532" alt="image" src="https://github.com/user-attachments/assets/aa4f84aa-46eb-4578-8cfd-9f8a88cba3df" />
+
+
 ## Install
 
 You need:
