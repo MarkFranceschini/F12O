@@ -1,4 +1,4 @@
-# F12O
+# F12O (Factory Studio)
 
 A canvas for designing assembly lines and running a software factory on
 them. Drag machines onto the canvas, wire them up, give the planner a seed
