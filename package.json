@@ -1,0 +1,22 @@
+{
+  "name": "f12o",
+  "version": "1.0.0",
+  "description": "F12O: design assembly lines on a canvas and run a software factory on them",
+  "main": "server/index.js",
+  "scripts": {
+    "prestart": "node scripts/ensure-factory.js",
+    "start": "node server/index.js",
+    "test": "node --test",
+    "build-factory": "bash scripts/build-factory.sh"
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "^0.73.1",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "bin": {
+    "f12o": "server/index.js"
+  }
+}
